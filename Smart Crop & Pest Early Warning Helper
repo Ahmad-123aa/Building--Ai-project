@@ -1,0 +1,58 @@
+# Smart Crop & Pest Early Warning Helper
+
+Building AI course project
+
+## Summary
+
+A mobile-friendly AI assistant that helps farmers spot crop diseases and pest risks early using leaf photos and local weather patterns. Designed to give quick, practical guidance in simple language before damage spreads across the field.
+
+## Background
+
+* **The Problem:** Crop pests, fungal infections, and sudden weather shifts can damage harvests quickly when noticed late, especially for small-scale farmers who do not have immediate access to an agricultural specialist.
+* **How Common It Is:** Seasonal pest outbreaks and plant diseases occur every growing cycle across agricultural areas, often causing avoidable yield loss and extra input costs.
+* **Personal Motivation:** Growing up around local farming communities, seeing good crops suffer from delayed identification or guesswork around sprays makes practical early-warning tools deeply meaningful.
+* **Why It Matters:** Timely detection helps protect food supply, reduce unnecessary chemical use, and support better decision-making at the right stage of crop growth.
+
+## How is it used?
+
+* **Context & Users:** Used by smallholders, farm workers, and local agricultural advisors directly in the field or at home on a basic smartphone when unusual spots, yellowing, or insect activity appear on leaves.
+* **Workflow:**
+  1. The user takes or uploads a clear photo of an affected leaf and selects the crop type and approximate growth stage.
+  2. The system checks visual patterns alongside local temperature and humidity trends.
+  3. It shows a likely issue or risk level along with simple next steps (such as inspecting nearby plants or consulting a local agronomist).
+* **Stakeholders & Perspectives:**
+  * *Farmers* need clear, low-bandwidth, non-technical advice they can trust in busy field conditions.
+  * *Agronomists and extension workers* benefit from structured observations that help prioritize visits and spot recurring regional issues.
+  * *Local input sellers or cooperatives* may use aggregate trends to plan stock responsibly without pushing unnecessary products.
+
+## Data sources and AI methods
+
+* **Data Sources:** Public plant-leaf image datasets (such as PlantVillage or regional agricultural datasets), local historical/current weather data (temperature, humidity, rainfall), and verified agricultural extension guides. Data quality depends on lighting variety, clear labeling, and accurate local crop conditions.
+* **AI Techniques:**
+  * **Computer Vision (Image Classification / Object Detection):** To identify visual signs on leaves such as spots, discoloration, or damage patterns.
+  * **Tabular / Time-Series Risk Scoring:** To combine weather conditions (like high humidity and warmth) with crop stage to estimate disease or pest likelihood.
+  * **Simple Rule + Confidence Thresholds:** To abstain or ask for a clearer photo when confidence is low instead of guessing.
+
+| Component | Purpose | Key Input |
+| :--- | :--- | :--- |
+| Vision Model | Spot visual leaf symptoms | Leaf image & crop type |
+| Weather Context | Assess environmental risk | Temperature & humidity |
+| Guidance Layer | Present clear next steps | Risk score & extension notes |
+
+## Challenges
+
+* **What It Does Not Solve:** It cannot diagnose every soil nutrient deficiency, root disease, viral infection, or complex multi-stress problem from a single photo alone, nor does it replace hands-on expert inspection or lab testing.
+* **Limitations & Ethics:**
+  * *Image & Environment Limits:* Blurry photos, harsh sunlight, shadows, or unfamiliar local crop varieties can cause mistakes.
+  * *Data Bias:* Models trained mostly on lab or specific-region images may underperform in real-world fields.
+  * *Responsible Guidance:* Overconfident false alarms could lead to wasted money on sprays, while missed issues could delay action—so the tool should clearly state uncertainty and encourage verification.
+
+## What next?
+
+* **Growth & Expansion:** Add voice-first interaction in local languages, offline-friendly lightweight models for weak internet connections, and community verification with local agriculture experts.
+* **Skills & Help Needed:** Support from agricultural specialists to validate labels and advice, machine learning practitioners to test model accuracy on real field photos, and front-end builders to keep the interface simple and fast.
+
+## Acknowledgments
+
+* **Course Inspiration:** Created as part of the **Elements of AI – Building AI** course by **Reaktor** and the **University of Helsinki**, and structured using the course's final project template.
+* **Community & Open Knowledge:** Inspired by open agricultural datasets, public extension guidelines, and open-source machine learning resources (any external datasets, code snippets, or images added to this repository will be credited with their respective creators and licenses).
